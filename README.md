@@ -56,7 +56,7 @@ It features complete control over books, user tracking, issue/return operations,
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/rithvikchandan/LIBRARY-MANAGMENT.git
+(https://github.com/Sharvaani25/LibraryManager.git)
 cd LIBRARY-MANAGMENT
 ````
 
