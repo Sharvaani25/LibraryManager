@@ -108,18 +108,3 @@ Open `dashboard.html` in a browser to preview the library dashboard. The current
 └── README.md
 ```
 
----
-
-## 🙌 Developed By
-
-Mahindra University
-
-
----
-
-## 📄 License
-
-This project is licensed under the **MIT License**.
-
-```
-
